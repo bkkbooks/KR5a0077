@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0077/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0077/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上玉華洞章拔亡度世昇仙妙經
+  date: '2015-08-28 23:35:40.703735'
+  source:
+    repository: kanripo
+    path: KR5a0077
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0077_000-ZTDZ.yaml, hash: 'sha256:0489a5cd5fa80c989e1f18cf31ae3da2e296819b29c5da47179f819a205b315e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0077_000-ZTDZ.markers.yaml, hash: 'sha256:140404c5a08ac862b50e2eda1782ab4aa00de699e643fbaf8680e79203d32ee5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0077_SJB_000-020044c
+    span:
+    - body
+    - 0
+    - 3630
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1da52cdf5d224e30022c0e8599e018bb645672e9da7f1ed61256664620bc4220
